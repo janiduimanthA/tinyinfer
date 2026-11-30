@@ -224,3 +224,7 @@ weights/
 
 # Evaluation text (downloaded by eval_quant.py)
 data/
+
+
+# C++ build output
+build/

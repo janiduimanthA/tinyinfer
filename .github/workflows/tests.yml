@@ -37,5 +37,12 @@ jobs:
           mkdir -p data
           curl -sSL -o data/tinyshakespeare.txt https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt
 
+
+      - name: Build C++ engine
+        run: |
+          cmake -S cpp -B build
+          cmake --build build -j
+
+          
       - name: Run tests
         run: pytest -v
